@@ -1,0 +1,146 @@
+<html>
+<head>
+    <title>My Home Page</title>
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn1").click(function () {
+                $("h1").fadeIn(1510);
+
+            });
+        });
+
+
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+
+        body {
+            background:skyblue;
+            color: white;
+
+        }
+
+        /* Header */
+        header {
+            background:skyblue;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 35px;
+            color:black;
+            font-weight: bold;
+        }
+
+        nav a {
+            color:gray;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 20px;
+        }
+
+        nav a:hover {
+            color:rgb(14, 81, 188);
+        }
+
+        img {
+            border-radius: 20px;
+            transition: transform 5s;
+
+
+        }
+
+        img:hover {
+            transform: skewY(180deg);
+        }
+
+        .hero {
+            height: 90vh;
+            background-image: url("back.jpg");
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background-blend-mode: darken;
+            background-color:none;
+        }
+
+        h1{
+             
+            color: rgb(17, 78, 220);
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: none;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 20px;
+            width: 60%;
+            display: none;
+        }
+
+        input {
+            padding: 15px 30px;
+            font-size: 20px;
+            background:whitesmoke;
+            color:blue;
+            border:5px solid black;
+            cursor: pointer;
+            border-radius: 2px;
+        }
+
+        .hero button:hover {
+            background: black;
+            color: red;
+        }
+</style>
+</head>
+<body>
+
+    <header>
+    <div class="logo">ANKIT-KICKS</div>
+    <nav>
+        <a href="shoes.html">Shoes</a>
+        <a href="types.html">Types</a>
+        <a href="fadein-fadeout.html">fadeIn-fadeout</a>
+        <a href="before-after.html">Before-After</a>
+        <a href="show-hide.html">show-hide</a>
+         
+    </nav>
+    </header>
+
+    <section class="hero">
+
+        <h1>WELCOME TO ANKIT-KICKS</h1>
+
+        <input type="button" value="click" id="btn1"><br>
+
+    </section>
+    <footer>
+© 2026 ANKIT KICKS
+</footer>
+
+
+
+
+
+</body>
+
+</html>

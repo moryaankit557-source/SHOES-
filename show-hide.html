@@ -1,0 +1,143 @@
+ 
+<html>
+<head>
+<title>SHOW-HIDE</title>
+<script src="jquery-4.0.0.min.js"></script>
+<style>
+
+
+        body {
+            background:gainsboro;
+            background-image: url("back.jpg");
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+        img:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(255, 0, 60, 3.25)
+        }
+
+        h1 {
+            color:black;
+            margin-top: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 16px;
+            background:yellow;
+            color: black;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+              transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(255, 0, 60, 3.25)
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background:black;
+            padding: 10px;
+            width: 200px;
+            border-radius: 10px;
+            display: none;
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            border-radius: 10px;
+        }
+    </style>
+
+    <script>
+
+        $(document).ready(function () {
+
+            $("#show").click(function () {
+                $(".card").fadeIn(2000);
+            });
+
+            $("#hide").click(function () {
+                $(".card").fadeOut(2000);
+            });
+
+        });
+
+    </script>
+
+</head>
+
+<body>
+
+    <h1>SHOW-HIDE</h1>
+
+    <button id="show">Show shoes</button>
+    <button id="hide">Hide shoes</button>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="uni2.jpg">
+            <h3>Thanos</h3>
+        </div>
+
+        <div class="card">
+            <img src="uni1.avif">
+            <h3>Loki</h3>
+        </div>
+
+        <div class="card">
+            <img src="uni3.jpg">
+            <h3>Green Goblin</h3>
+        </div>
+
+        <div class="card">
+            <img src="gif1.gif">
+            <h3>Doctor Octopus</h3>
+        </div>
+
+        <div class="card">
+            <img src="type3.webp">
+            <h3>Red Skull</h3>
+        </div>
+
+        <div class="card">
+            <img src="type6.webp">
+            <h3>Ultron</h3>
+        </div>
+
+        <div class="card">
+            <img src="uni3.jpg">
+            <h3>Venom</h3>
+        </div>
+
+        <div class="card">
+            <img src="uni1.avif">
+            <h3>Magneto</h3>
+        </div>
+        <div class="card">
+            <img src="type1.webp">
+            <h3>Hela</h3>
+        </div>
+        <div class="card">
+            <img src="gif2.gif">
+            <h3>Scarlet Witch</h3>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

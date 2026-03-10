@@ -1,0 +1,252 @@
+<html>
+<head>
+<script src="jquery-4.0.0.min.js"></script>
+    <script>
+
+        $(document).ready(function () {
+
+            $(".card").click(function () {
+
+                $(this).animate({
+                    width: "280px",
+                    height: "380px"
+                }, 800);
+
+                $(this).next(".text").slideDown(600);
+
+            });
+
+
+            $("#stop").click(function () {
+
+                $(".card").stop();
+                $(".text").stop();
+
+            });
+
+        });
+
+        $(".card").hover(function(){
+    $(this).animate({
+        width:"380px",
+        height:"380px"
+    },400);
+},
+function(){
+    $(this).animate({
+        width:"360px",
+        height:"360px"
+    },400);
+});
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        body {
+            background:skyblue;
+            background-image: url("back.jpg");
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100%;
+            color: white;
+        }
+
+        .card:hover .info h3{
+         color:skyblue;
+        }
+
+        
+        
+        .card {
+    position: relative;
+    width: 360px;
+    height: 360px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    background: black;
+    transition: 0.5s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(60%);
+    transition: 0.5s;
+}
+
+.card:hover img {
+    filter: grayscale(0%);
+}
+
+        .team {
+            display: flex;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            position: relative;
+            width: 360px;
+            height: 360px;
+            border-radius: 20px;
+            overflow: hidden;
+            cursor: pointer;
+            background:black;
+        }
+
+        .card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(60%);
+        }
+
+        .info {
+            position: absolute;
+            bottom: 30px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            z-index: 3;
+        }
+
+        .info h3 {
+            color:black;
+            font-size: 22px;
+        }
+
+        .info span {
+            color:whitesmoke;
+        }
+
+        .card:hover + .text{
+        display:block;
+}
+
+        .text {
+            display: none;
+            background:skyblue;
+            color:black;
+            padding: 15px;
+            width: 260px;
+            text-align: center;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 10px 25px;
+            background:blue;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 20px;
+        }
+    </style>
+
+
+
+</head>
+
+<body>
+
+    <section class="team">
+
+        <div>
+
+            <div class="card">
+                <img src="uni1.avif">
+
+                <div class="info">
+                    <h3>Fashionable Sneaker white</h3>
+                    <span>Unique-Shoes-Lemetted-Addition</span>
+                </div>
+
+            </div>
+
+            <div class="text">
+                ANKIT-KICKS* offers stylish, comfortable,and
+                high-quality sneakers designed for everyday wear.
+                Our collection blends modern fashion with durability,
+                giving you the perfect balance of style and performance.
+                Step into confidence with unique designs that keep you
+                looking fresh and feeling comfortable all day long.
+
+                 
+            </div>
+
+        </div>
+
+
+
+        <div>
+
+            <div class="card">
+                <img src="uni2.jpg">
+
+                <div class="info">
+                    <h3>Round Toe Sneaker</h3>
+                    <span>Unique-Shoes-Lemetted-Addition</span>
+                </div>
+
+            </div>
+
+            <div class="text">
+                ANKIT-KICKS* offers stylish, comfortable,and
+                high-quality sneakers designed for everyday wear.
+                Our collection blends modern fashion with durability,
+                giving you the perfect balance of style and performance.
+                Step into confidence with unique designs that keep you
+                looking fresh and feeling comfortable all day long.
+                 
+            </div>
+            
+
+        </div>
+
+
+
+        <div>
+
+            <div class="card">
+                <img src="uni3.jpg">
+
+                <div class="info">
+                    <h3>Cool shoes </h3>
+                    <span>Unique-Shoes-Lemetted-Addition</span>
+                </div>
+
+            </div>
+
+            <div class="text">
+                ANKIT-KICKS* offers stylish, comfortable,and
+                high-quality sneakers designed for everyday wear.
+                Our collection blends modern fashion with durability,
+                giving you the perfect balance of style and performance.
+                Step into confidence with unique designs that keep you
+                looking fresh and feeling comfortable all day long.
+                 
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <button id="stop">Shop</button>
+
+</body>
+
+</html>

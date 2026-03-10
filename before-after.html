@@ -1,0 +1,122 @@
+<html>
+<head>
+<script src="jquery-4.0.0.min.js"></script>
+<script>
+
+        $(document).ready(function () {
+            $("#btn1").click(function () {
+                $("img").before("<img src='gif1.gif' height='400px' width='300px'>");
+
+            });
+        });
+        $(document).ready(function () {
+            $("#btn2").click(function () {
+                $("img").after("<img src='gif2.gif' height='400px' width='300px'>");
+
+            });
+        });
+        $(document).ready(function () {
+            $("#btn3").click(function () {
+                $("img").remove();
+
+            });
+        });
+
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        body {
+            margin-left: 290px;
+            background: gray;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        input {
+            padding: 10px 25px;
+            color: white;
+            background-color: red;
+            text-align: center;
+            margin-left: 100px;
+
+
+        }
+
+        img {
+            background: linear-gradient(145deg,black);
+            padding: 6px;
+            margin: 7px;
+            box-shadow: 0 15px 40px black;
+            transition: 0.3s;
+            border-radius: 20px;
+
+
+        }
+
+        img:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(255, 0, 60, 3.25)
+        }
+
+        h1 {
+            font-size: 50px;
+            color:red;
+            letter-spacing: 10px;
+            margin-bottom: 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin-left: 250px;
+
+        }
+
+        h1:hover {
+            text-shadow: 0 20px 60px rgba(255, 0, 60, 3.25);
+        }
+    </style>
+    <body>
+
+
+        <section class="team">
+        <div class="card"></div>
+        <h1>Before-After-Remove</h1>
+
+
+        <img src="uni2.jpg" height="400px"
+            width="300px">
+
+        <img src="uni3.jpg" height="400px"
+            width="300px">
+
+        <img src="uni1.avif" height="400px" width="300px">
+
+        <img src="type4.webp" height="400px"
+            width="300px">
+
+        <img src="uni3.jpg" height="400px"
+            width="300px">
+        
+        <img src="type6.webp" height="400px"
+            width="300px"><br>
+
+
+
+
+
+
+
+        <input type="button" value="before" id="btn1">
+        <input type="button" value="after" id="btn2">
+        <input type="button" value="remove" id="btn3">
+
+    </section>
+
+</body>
+</head>
+
+</html>

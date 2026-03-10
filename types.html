@@ -1,0 +1,170 @@
+ <html>
+<head>
+<title>TYPES OF SHOES</title>
+
+    <script src="jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $("#btn1").click(function () {
+                $("img").fadeOut(3000);
+            });
+        });
+        $(document).ready(function () {
+            $("#btn2").click(function () {
+                $("img").fadeIn(3000);
+            });
+        });
+    </script>
+    <style>
+
+        
+        body {
+            background: black;
+             background-image: url("back.jpg");
+            color:black;
+            font-family: Arial;
+            text-align: center;
+            margin: 0;
+        }
+
+        h1 {
+            letter-spacing: 4px;
+            margin-top: 20px;
+        }
+
+        
+
+        .subtitle {
+            color: gray;
+            margin-bottom: 40px;
+        }
+
+        .phase {
+            color: rgb(143, 124, 19);
+            font-size: 20px;
+            text-align: left;
+            margin-left: 80px;
+            margin-top: 40px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+
+        .movie {
+            width: 320px;
+            background:skyblue;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        img {
+            width: 300px;
+            height: 300px;
+            
+        }
+
+        .p {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        input {
+            padding: 10px 20px;
+            font-size: 16px;
+            background:gray;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+         
+        
+        
+
+        
+    </style>
+
+
+
+    </script>
+
+</head>
+
+<body>
+
+    <h1>TYPES OF SHOES</h1>
+    <input type="button" value="fadeOut Marvel Movies" id="btn1">
+    <input type="button" value="fadeIn Marvel Movies" id="btn2">
+
+    <p class="subtitle"></p>
+
+    <div class="phase">Footwear is broadly defined as any outer covering for the human foot
+                       intended to provide protection, comfort, and a platform for various
+                       activities. In professional and fashion contexts, shoes are generally
+                       distinguished from boots by their height; shoes typically have a topline
+                       that stays below the ankle bone, while boots extend above it. 
+                    </div>
+
+    <div class="container">
+
+        <div class="movie">
+            <img src="type1.webp">
+            <p>IRON MAN 2 (2010)</p>
+        </div>
+
+        <div class="movie">
+            <img src="type2.webp">
+            <p>(In 1917, Converse introduced the famous
+                Converse ANKIT-KICKS shoes. They became
+                 verypopular for casual wear).</p>
+        </div>
+
+        <div class="movie">
+            <img src="type3.webp">
+            <p>In 1917, Converse released the Converse
+               ANKIT-KICKS, one of the first popular sports
+               shoes, especially for basketball.</p>
+        </div>
+
+    </div>
+
+     
+
+    <div class="container">
+
+        <div class="movie">
+            <img src="type4.webp">
+            <p>Boots first appeared around 1000 BC.
+                People in ANKIT-KICKS ancient civilizations
+                usedthem to protect their feet from cold
+                weather, mud, and rough ground.</p>
+        </div>
+
+        <div class="movie">
+            <img src="type5.webp">
+            <p>In 1936, the INDIN company ANKIT-KICKS
+                introduced a famous loafer called Weejuns.
+                These shoes became very popular for casual
+                and semi-formal wear.</p>
+        </div>
+
+        <div class="movie">
+            <img src="type6.webp">
+            <p>Leather has been used for thousands of years.
+                 Early humans used animal skin to make clothes
+                  and shoes for protection.</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
